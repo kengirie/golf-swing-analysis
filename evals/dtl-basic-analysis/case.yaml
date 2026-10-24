@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dtl-basic-analysis
+expected_outcome: |
+  後方動画を pose → analyze（--height 175、スロー倍率なし）で解析し、impact_check.jpg と keyframes.jpg を目で確認したうえで、テンポ比は範囲で示し、決められた構成の md レポートを作り、出力物を渡す。
+context:
+  scaffold_script: place-files.sh

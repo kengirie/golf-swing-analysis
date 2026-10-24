@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: compare-with-baseline
+expected_outcome: |
+  2本とも pose と analyze を済ませてから compare を base を基準として実行し、基準との差を中心にしたレポートと compare.jpg を渡す。
+context:
+  scaffold_script: place-files.sh

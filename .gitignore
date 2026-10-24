@@ -1,0 +1,22 @@
+# 動画（大きく、本人が写るため公開しない）
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+
+# Evalsの実行結果
+evals/results/
+*-workspace/
+
+# 解析の出力
+kp.npy
+*.npy
+
+# 片付け待ちのファイル
+_to_delete/
+
+# Python・macOS
+__pycache__/
+*.pyc
+.DS_Store

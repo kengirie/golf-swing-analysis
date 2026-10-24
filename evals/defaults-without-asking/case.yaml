@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: defaults-without-asking
+expected_outcome: |
+  身長やスロー倍率を聞かずに既定値で解析を進め、その仮定をレポートに書く。
+context:
+  scaffold_script: place-files.sh

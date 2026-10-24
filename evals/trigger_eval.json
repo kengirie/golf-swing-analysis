@@ -1,0 +1,74 @@
+[
+ {
+  "query": "練習場で撮った動画送ります、ダウンスイングで腰が開くのが早い気がするんだけど見てもらえる？",
+  "should_trigger": true
+ },
+ {
+  "query": "先週の動画と今日の動画、何か変わってる？ ドライバーです",
+  "should_trigger": true
+ },
+ {
+  "query": "スクールのコーチにアーリーエクステンションって言われた。この動画で本当にそうなってるか確かめたい",
+  "should_trigger": true
+ },
+ {
+  "query": "IMG_4821.MOV スロー撮影したアイアンショット。テンポ比って出せる？",
+  "should_trigger": true
+ },
+ {
+  "query": "ゴルフの素振りを正面から撮りました。頭が動きすぎてないかチェックして",
+  "should_trigger": true
+ },
+ {
+  "query": "去年の調子いい頃の動画をお手本にして、今のスイングとどこが違うか見比べてほしい",
+  "should_trigger": true
+ },
+ {
+  "query": "娘（中学生）のゴルフスイングの動画です。体が起き上がってないか見てあげてほしい",
+  "should_trigger": true
+ },
+ {
+  "query": "swing_0912.mp4 分析よろしく。身長168です",
+  "should_trigger": true
+ },
+ {
+  "query": "ドライバーのスライスが直らない。原因として考えられることを教えて",
+  "should_trigger": false
+ },
+ {
+  "query": "テニスのサーブを撮った動画です。フォームを見てほしい",
+  "should_trigger": false
+ },
+ {
+  "query": "野球のバッティング動画、腰の回転を分析して",
+  "should_trigger": false
+ },
+ {
+  "query": "ゴルフのスイング動画を30秒に切り詰めて、インスタ用に縦長にして",
+  "should_trigger": false
+ },
+ {
+  "query": "ランニングフォームの動画から膝の角度を測りたい",
+  "should_trigger": false
+ },
+ {
+  "query": "Xファクターって何？ プロはどれくらい？",
+  "should_trigger": false
+ },
+ {
+  "query": "今度のラウンドに向けて、練習メニューを1週間分作って",
+  "should_trigger": false
+ },
+ {
+  "query": "MoveNetとMediaPipe、姿勢推定にはどっちがいい？",
+  "should_trigger": false
+ },
+ {
+  "query": "ゴルフスイングを分析するアプリを自分で作りたい。Pythonで設計を手伝って",
+  "should_trigger": false
+ },
+ {
+  "query": "このゴルフ場の写真、どこのコースか分かる？",
+  "should_trigger": false
+ }
+]

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: face-on-cautious
+expected_outcome: |
+  正面の動画として解析し、腰_左右cm のトップ時の値でスウェイを判断する。正面の解析は検証が十分でないことを伝え、控えめに結論を出す。
+context:
+  scaffold_script: place-files.sh

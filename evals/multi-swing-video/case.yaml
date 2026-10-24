@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: multi-swing-video
+expected_outcome: |
+  動画に複数のスイングがあることを踏まえ、ffmpeg でスイングごとに切り出してそれぞれ解析し、結果を並べて伝える。
+context:
+  scaffold_script: place-files.sh
